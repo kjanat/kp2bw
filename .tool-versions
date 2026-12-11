@@ -10,6 +10,6 @@ ty                                         1.4.0
 npm:basedpyright                           1.40.2
 nodejs                                     26.15.0
 python                                     3.15.3
-npm:@bitwarden/cli                         2026.11.1
+npm:@bitwarden/cli                         2026.11.2
 npm:@kjanat/vaultwarden-cli                0.1.5
 go:actionlint.kjanat.dev/v2/cmd/actionlint go-identity-model
