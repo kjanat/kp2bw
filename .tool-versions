@@ -1,5 +1,5 @@
 github:kjanat/kprint                       0.66.0
-uv                                         0.13.14
+uv                                         0.13.15
 crane                                      0.22.1
 bun                                        1.4.5
 tombi                                      1.12.0
