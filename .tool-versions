@@ -7,7 +7,7 @@ github:kjanat/runner                       0.28.0
 github:kjanat/envctl                       0.9.1
 ruff                                       0.17.8
 ty                                         1.5.0
-npm:basedpyright                           1.40.2
+npm:basedpyright                           1.40.3
 nodejs                                     26.15.1
 python                                     3.15.3
 npm:@bitwarden/cli                         2026.11.2
