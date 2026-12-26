@@ -2,7 +2,7 @@ github:kjanat/kprint                       0.70.0
 uv                                         0.14.0
 crane                                      0.22.1
 bun                                        1.5.0
-tombi                                      1.12.1
+tombi                                      1.12.7
 github:kjanat/runner                       0.28.0
 github:kjanat/envctl                       0.9.1
 ruff                                       0.17.8
